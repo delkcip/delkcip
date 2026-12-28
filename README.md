@@ -1,4 +1,13 @@
-## Hi there 👋
+## Hey. I'm Delkcip.
+Developer•Systems Enthusiast•Hardware Engineer
+
+I'd love to contribute to projects, contact me if you think i'd be of any help :)
+
+I'm working on:
+    ~ 6 DoF laser pointing arm
+    ~ 3D Graphics engine
+[![My Skills](https://skillicons.dev/icons?i=c,rust,py,bash,vim,linux,arch,raspberrypi,godot,blender)](https://skillicons.dev)
+
 
 <!--
 **delkcip/delkcip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
