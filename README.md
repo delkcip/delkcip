@@ -2,11 +2,13 @@
 **Developer•Systems Enthusiast•Hardware Engineer**  
 
 My software passion is for optimised ASCII terminal trinkets, i've added a few links below to some CLI apps that I have developed.  
+
 Hardware projects I enjoy include RaspberryPi robots and designing PCBs in kicad.
 
 I'm working on:  
     ~ 6 DoF laser pointing arm  
     ~ 3D Graphics engine  
+
 > I'd love to contribute to projects, contact me if you think i'd be of any help :)  
 [![My Skills](https://skillicons.dev/icons?i=c,rust,py,bash,vim,linux,arch,raspberrypi,godot,blender)](https://skillicons.dev)
 
